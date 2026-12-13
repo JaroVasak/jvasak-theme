@@ -3,7 +3,7 @@ Theme Name: jvasak
 Theme URI: https://jvasak.com/
 Author: Jaroslav Vašák
 Description: Minimal block theme for jvasak.com. Self-hosted fonts, no front-end JavaScript.
-Version: 1.4.1
+Version: 1.4.2
 Requires at least: 6.6
 Requires PHP: 8.1
 License: GPL-2.0-or-later
@@ -945,4 +945,13 @@ a:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
   .jv-video img, .jv-video-play,
   .jv-menu a::after { transition: none; }
   .jv-ml .ml-form-embedSubmitLoad { animation: none; }
+}
+
+@media (min-width: 768px) {
+  .jv-hero .wp-block-cover__background {
+    background:
+      linear-gradient(180deg, rgba(0,10,4,.35) 0%, transparent 20%),
+      linear-gradient(90deg, rgba(0,10,4,.72) 0%, rgba(0,10,4,.46) 40%, rgba(1,11,5,.10) 60%, rgba(1,11,5,.04) 100%),
+      linear-gradient(0deg, rgba(4,24,16,.45), transparent 45%) !important;
+  }
 }
